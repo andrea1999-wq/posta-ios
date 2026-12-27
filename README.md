@@ -50,6 +50,7 @@ It updates itself together with your server.
 |---|---|
 | 📱 **Full screen** | without Safari's bars, and nothing hidden behind the camera |
 | 🔔 **Notifications** | encrypted, with sender, subject and the first words; or only that something arrived |
+| ✈️ **Without the server** | the messages of the last 30 days can still be read and searched |
 | ⌨️ **Writing** | the keyboard doesn't cover "Send", also with the iPhone on its side |
 | 🪟 **iPad** | list and message side by side, also held upright |
 | 📎 **Attachments** | PDFs, invoices and `.eml` open inside; the iOS sheet saves them or sends them to another app |
@@ -66,7 +67,8 @@ developer account and no app that expires after a few days. These parts are made
 - **Gestures**: a swipe that starts at the edge of the screen belongs to iOS and goes back; Posta leaves it alone, so a message isn't archived by mistake.
 - **Files**: web apps on the Home Screen have no downloads folder, so saving goes through the iOS share sheet.
 
-Your mail isn't kept on the device: it's read from your server each time, so without a connection there is no mail.
+The messages of the last days (30, or 7 or 90 as you choose in Settings → Mail) are also kept on the device, so you can read and search them when the server or the connection is missing. Sending, moving and deleting still
+need the server, and so do attachments. The copy is protected by the device's own lock and is deleted when you sign out. iOS may clear it if space runs out or Posta isn't opened for weeks: it is downloaded again on its own.
 
 ## What to know
 
@@ -141,6 +143,7 @@ Si aggiorna da sola insieme al tuo server.
 |---|---|
 | 📱 **Tutto schermo** | senza le barre di Safari, e niente nascosto dietro la fotocamera |
 | 🔔 **Notifiche** | cifrate, con mittente, oggetto e prime parole; oppure solo che è arrivato qualcosa |
+| ✈️ **Senza server** | i messaggi degli ultimi 30 giorni si leggono e si cercano lo stesso |
 | ⌨️ **Scrivere** | la tastiera non copre «Invia», anche con l'iPhone di lato |
 | 🪟 **iPad** | elenco e messaggio affiancati, anche in verticale |
 | 📎 **Allegati** | PDF, fatture e `.eml` si aprono dentro; il foglio di iOS li salva o li manda a un'altra app |
@@ -157,7 +160,8 @@ account da sviluppatore, e non c'è un'app che scade dopo qualche giorno. Queste
 - **I gesti**: uno scorrimento che parte dal bordo dello schermo è di iOS e torna indietro; Posta non lo tocca, così un messaggio non viene archiviato per sbaglio.
 - **I file**: le app web nella schermata Home non hanno una cartella dei download, quindi si salva dal foglio di condivisione di iOS.
 
-La posta non resta sul dispositivo: ogni volta si legge dal tuo server, quindi senza connessione non c'è posta.
+I messaggi degli ultimi giorni (30, oppure 7 o 90 come si sceglie in Impostazioni → Posta) restano anche sul dispositivo: si leggono e si cercano quando manca il server o la connessione. Per spedire, spostare e cancellare il
+server serve sempre, e così per gli allegati. La copia è protetta dal blocco del dispositivo e si cancella quando esci. iOS può svuotarla se lo spazio finisce o se Posta non si apre per settimane: si riscarica da sola.
 
 ## Da sapere
 
