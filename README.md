@@ -49,7 +49,7 @@ It updates itself together with your server.
 | | |
 |---|---|
 | 📱 **Full screen** | without Safari's bars, and nothing hidden behind the camera |
-| 🔔 **Notifications** | encrypted; by default they don't say who wrote or what |
+| 🔔 **Notifications** | encrypted, with sender, subject and the first words; or only that something arrived |
 | ⌨️ **Writing** | the keyboard doesn't cover "Send", also with the iPhone on its side |
 | 🪟 **iPad** | list and message side by side, also held upright |
 | 📎 **Attachments** | PDFs, invoices and `.eml` open inside; the iOS sheet saves them or sends them to another app |
@@ -140,7 +140,7 @@ Si aggiorna da sola insieme al tuo server.
 | | |
 |---|---|
 | 📱 **Tutto schermo** | senza le barre di Safari, e niente nascosto dietro la fotocamera |
-| 🔔 **Notifiche** | cifrate; di serie non dicono chi ha scritto né che cosa |
+| 🔔 **Notifiche** | cifrate, con mittente, oggetto e prime parole; oppure solo che è arrivato qualcosa |
 | ⌨️ **Scrivere** | la tastiera non copre «Invia», anche con l'iPhone di lato |
 | 🪟 **iPad** | elenco e messaggio affiancati, anche in verticale |
 | 📎 **Allegati** | PDF, fatture e `.eml` si aprono dentro; il foglio di iOS li salva o li manda a un'altra app |
