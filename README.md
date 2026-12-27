@@ -53,6 +53,19 @@ It updates itself together with your server.
 | 📎 **Attachments** | PDFs, invoices and `.eml` open inside; the iOS sheet saves them or sends them to another app |
 | 🔒 **Passkeys** | sign in with Face ID or Touch ID |
 
+## How it's made
+
+It's a web app: the same interface as on the PC, written in React and TypeScript, which your server sends to Safari's engine. There is no separate iOS code to install, and that's why there is no App Store, no
+developer account and no app that expires after a few days. These parts are made for iPhone and iPad:
+
+- **On the Home Screen** it opens as an app of its own, full screen, and leaves room for the camera and the bar at the bottom.
+- **Notifications** are Web Push: your server encrypts them for your device and hands them to Apple's service, which delivers them even with Posta closed.
+- **The keyboard**: on iOS it covers the page instead of shrinking it, so Posta measures the part still visible and moves the message you're writing above it.
+- **Gestures**: a swipe that starts at the edge of the screen belongs to iOS and goes back; Posta leaves it alone, so a message isn't archived by mistake.
+- **Files**: web apps on the Home Screen have no downloads folder, so saving goes through the iOS share sheet.
+
+Your mail isn't kept on the device: it's read from your server each time, so without a connection there is no mail.
+
 ## What to know
 
 - Notifications go through Apple's service, as for every web app on iOS: they are encrypted, Apple can't read them.
@@ -65,7 +78,7 @@ It updates itself together with your server.
 | [posta-webui](https://github.com/andrea1999-wq/posta-webui) | the interface, already included in the server |
 | [posta-windows](https://github.com/andrea1999-wq/posta-windows) | the app for Windows and Linux · [download](https://github.com/andrea1999-wq/posta-windows/releases/latest) |
 | [posta-android](https://github.com/andrea1999-wq/posta-android) | the app for Android · [download](https://github.com/andrea1999-wq/posta-android/releases/latest) |
-| **posta-ios** | the guide for iPhone and iPad (this one) |
+| **posta-ios** | the version for iPhone and iPad (this one) |
 
 ## License
 
@@ -129,6 +142,19 @@ Si aggiorna da sola insieme al tuo server.
 | 📎 **Allegati** | PDF, fatture e `.eml` si aprono dentro; il foglio di iOS li salva o li manda a un'altra app |
 | 🔒 **Passkey** | si entra con Face ID o Touch ID |
 
+## Com'è fatta
+
+È un'app web: la stessa interfaccia del PC, scritta in React e TypeScript, che il tuo server manda al motore di Safari. Non c'è un programma a parte da installare: per questo non servono App Store né
+account da sviluppatore, e non c'è un'app che scade dopo qualche giorno. Queste parti sono fatte apposta per iPhone e iPad:
+
+- **Dalla schermata Home** si apre come un'app a sé, a tutto schermo, e lascia spazio alla fotocamera e alla barra in basso.
+- **Le notifiche** sono Web Push: il tuo server le cifra per il tuo dispositivo e le dà al servizio di Apple, che le consegna anche con Posta chiusa.
+- **La tastiera**: su iOS copre la pagina invece di rimpicciolirla, quindi Posta misura la parte ancora visibile e ci sposta sopra il messaggio che scrivi.
+- **I gesti**: uno scorrimento che parte dal bordo dello schermo è di iOS e torna indietro; Posta non lo tocca, così un messaggio non viene archiviato per sbaglio.
+- **I file**: le app web nella schermata Home non hanno una cartella dei download, quindi si salva dal foglio di condivisione di iOS.
+
+La posta non resta sul dispositivo: ogni volta si legge dal tuo server, quindi senza connessione non c'è posta.
+
 ## Da sapere
 
 - Le notifiche passano dal servizio di Apple, come per ogni app web su iOS: sono cifrate, Apple non le può leggere.
@@ -141,7 +167,7 @@ Si aggiorna da sola insieme al tuo server.
 | [posta-webui](https://github.com/andrea1999-wq/posta-webui) | l'interfaccia, già compresa nel server |
 | [posta-windows](https://github.com/andrea1999-wq/posta-windows) | l'app per Windows e Linux · [scarica](https://github.com/andrea1999-wq/posta-windows/releases/latest) |
 | [posta-android](https://github.com/andrea1999-wq/posta-android) | l'app per Android · [scarica](https://github.com/andrea1999-wq/posta-android/releases/latest) |
-| **posta-ios** | la guida per iPhone e iPad (questo) |
+| **posta-ios** | la versione per iPhone e iPad (questo) |
 
 ## Licenza
 
