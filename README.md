@@ -34,7 +34,9 @@ You need a Posta server ([how to install it](https://github.com/andrea1999-wq/po
 1. Open the address of your server in **Safari**.
 2. Tap **Share**, then **Add to Home Screen**. Posta itself suggests it the first time.
 3. Open Posta **from the new icon** and sign in.
-4. Turn on notifications in **Settings → Notifications**: in Safari they don't arrive, from the Home Screen they do.
+4. For notifications: with Posta opened from the icon, go to **Settings → Notifications**, turn on **Notify me of new mail** and tap **Allow** when the iPhone or iPad asks. You do it once.
+
+Open Posta from the icon, not from Safari: Apple only allows notifications for apps on the Home Screen.
 
 It updates itself together with your server.
 
@@ -123,7 +125,9 @@ Servono un server di Posta ([come si installa](https://github.com/andrea1999-wq/
 1. Apri l'indirizzo del tuo server in **Safari**.
 2. Tocca **Condividi**, poi **Aggiungi alla schermata Home**. La prima volta lo suggerisce Posta stessa.
 3. Apri Posta **dalla nuova icona** ed entra.
-4. Accendi le notifiche in **Impostazioni → Notifiche**: dentro Safari non arrivano, dalla schermata Home sì.
+4. Per le notifiche: con Posta aperta dall'icona, vai in **Impostazioni → Notifiche**, accendi **Avvisami della posta nuova** e tocca **Consenti** quando l'iPhone o l'iPad lo chiede. Si fa una volta sola.
+
+Apri Posta dall'icona, non da Safari: Apple permette le notifiche solo alle app nella schermata Home.
 
 Si aggiorna da sola insieme al tuo server.
 
