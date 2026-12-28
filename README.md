@@ -54,6 +54,7 @@ It updates itself together with your server.
 | ⌨️ **Writing** | the keyboard doesn't cover "Send", also with the iPhone on its side |
 | 🪟 **iPad** | list and message side by side, also held upright |
 | 📎 **Attachments** | PDFs, invoices and `.eml` open inside; the iOS sheet saves them or sends them to another app |
+| 📅 **Calendar** | hold an event to drag it to another time or day; reminders as notifications; **Join** opens the meeting and **Open map** the Maps app |
 | 🔒 **Passkeys** | sign in with Face ID or Touch ID |
 
 ## How it's made
@@ -67,12 +68,13 @@ developer account and no app that expires after a few days. These parts are made
 - **Gestures**: a swipe that starts at the edge of the screen belongs to iOS and goes back; Posta leaves it alone, so a message isn't archived by mistake.
 - **Files**: web apps on the Home Screen have no downloads folder, so saving goes through the iOS share sheet.
 
-The messages of the last days (30, or 7 or 90 as you choose in Settings → Mail) are also kept on the device, so you can read and search them when the server or the connection is missing. Sending, moving and deleting still
+The messages of the last days (30, or 7 or 90 as you choose in Settings → Reading) are also kept on the device, so you can read and search them when the server or the connection is missing. Sending, moving and deleting still
 need the server, and so do attachments. The copy is protected by the device's own lock and is deleted when you sign out. iOS may clear it if space runs out or Posta isn't opened for weeks: it is downloaded again on its own.
 
 ## What to know
 
 - Notifications go through Apple's service, as for every web app on iOS: they are encrypted, Apple can't read them.
+- iOS shows no buttons on the notifications of web apps: from a reminder, tap it and Posta opens on the event, with **Join**.
 - There is no lock of its own as in the Android app. On iOS 18 you can lock the icon: hold it down, then "Require Face ID".
 - It was tested with Safari's engine and simulated screens, **not yet on a real iPhone or iPad**. If something is off, [open an issue](https://github.com/andrea1999-wq/posta-ios/issues), with the model and the iOS version.
 
@@ -147,6 +149,7 @@ Si aggiorna da sola insieme al tuo server.
 | ⌨️ **Scrivere** | la tastiera non copre «Invia», anche con l'iPhone di lato |
 | 🪟 **iPad** | elenco e messaggio affiancati, anche in verticale |
 | 📎 **Allegati** | PDF, fatture e `.eml` si aprono dentro; il foglio di iOS li salva o li manda a un'altra app |
+| 📅 **Calendario** | tieni premuto un appuntamento per trascinarlo a un'altra ora o un altro giorno; promemoria con le notifiche; **Partecipa** apre la riunione e **Apri mappa** l'app Mappe |
 | 🔒 **Passkey** | si entra con Face ID o Touch ID |
 
 ## Com'è fatta
@@ -160,12 +163,13 @@ account da sviluppatore, e non c'è un'app che scade dopo qualche giorno. Queste
 - **I gesti**: uno scorrimento che parte dal bordo dello schermo è di iOS e torna indietro; Posta non lo tocca, così un messaggio non viene archiviato per sbaglio.
 - **I file**: le app web nella schermata Home non hanno una cartella dei download, quindi si salva dal foglio di condivisione di iOS.
 
-I messaggi degli ultimi giorni (30, oppure 7 o 90 come si sceglie in Impostazioni → Posta) restano anche sul dispositivo: si leggono e si cercano quando manca il server o la connessione. Per spedire, spostare e cancellare il
+I messaggi degli ultimi giorni (30, oppure 7 o 90 come si sceglie in Impostazioni → Lettura) restano anche sul dispositivo: si leggono e si cercano quando manca il server o la connessione. Per spedire, spostare e cancellare il
 server serve sempre, e così per gli allegati. La copia è protetta dal blocco del dispositivo e si cancella quando esci. iOS può svuotarla se lo spazio finisce o se Posta non si apre per settimane: si riscarica da sola.
 
 ## Da sapere
 
 - Le notifiche passano dal servizio di Apple, come per ogni app web su iOS: sono cifrate, Apple non le può leggere.
+- iOS non mostra pulsanti sulle notifiche delle app web: tocca il promemoria e Posta si apre sull'appuntamento, con **Partecipa**.
 - Non c'è un blocco proprio come nell'app Android. Da iOS 18 si può bloccare l'icona: tienila premuta, poi «Richiedi Face ID».
 - È provata con il motore di Safari e schermi simulati, **non ancora su un iPhone o iPad vero**. Se qualcosa non va, [apri una segnalazione](https://github.com/andrea1999-wq/posta-ios/issues) con il modello e la versione di iOS.
 
